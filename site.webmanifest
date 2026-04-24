@@ -1,0 +1,21 @@
+{
+  "name": "Calendar Gen",
+  "short_name": "Calendar Gen",
+  "description": "Turn quick notes into Apple Calendar friendly .ics files.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#fff5b8",
+  "theme_color": "#fff5b8",
+  "icons": [
+    {
+      "src": "icons/icon128-fresh.png",
+      "sizes": "128x128",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon512-small.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

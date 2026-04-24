@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#fff5b8" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta
+      name="description"
+      content="Turn quick notes into Apple Calendar friendly .ics files on iPhone."
+    />
+    <title>Calendar Gen for iPhone</title>
+    <link rel="manifest" href="site.webmanifest" />
+    <link rel="apple-touch-icon" href="icons/icon512-small.png" />
+    <link rel="stylesheet" href="popup.css" />
+    <link rel="stylesheet" href="iphone.css" />
+  </head>
+  <body class="app-mobile" data-app-mode="web">
+    <main class="shell">
+      <section class="hero">
+        <p class="eyebrow">iPhone Web App</p>
+        <h1>Calendar Gen</h1>
+        <p class="lede">
+          Write messy notes, let the parser pull out the event, then share or
+          download one Apple Calendar friendly <code>.ics</code> file on your
+          phone.
+        </p>
+      </section>
+
+      <section class="panel">
+        <div class="panel-header">
+          <div>
+            <h2>Source Text</h2>
+            <p>Four lines work best: title, time, location, notes.</p>
+          </div>
+        </div>
+
+        <div class="source-input-wrap">
+          <div class="source-guide" aria-hidden="true">
+            <div class="source-guide-line" data-guide-line="0">Title:</div>
+            <div class="source-guide-line" data-guide-line="1">Time:</div>
+            <div class="source-guide-line" data-guide-line="2">Location:</div>
+            <div class="source-guide-line" data-guide-line="3">Notes:</div>
+          </div>
+          <textarea id="source-text" rows="8" spellcheck="false"></textarea>
+        </div>
+
+        <div class="settings">
+          <label class="field">
+            <span>Timezone</span>
+            <input id="timezone" type="text" />
+          </label>
+
+          <label class="field">
+            <span>Reminder Minutes</span>
+            <input id="reminder-minutes" type="number" min="0" step="5" value="30" />
+          </label>
+        </div>
+
+        <div class="actions">
+          <button id="load-sample" class="ghost">Sample</button>
+          <button id="parse-events" class="primary">Parse Events</button>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-header">
+          <div>
+            <h2>Review</h2>
+            <p id="summary">No events parsed yet.</p>
+          </div>
+        </div>
+
+        <div id="event-list" class="event-list">
+          <div class="empty-state">
+            Only the highest-confidence event is kept. If confidence is below
+            70%, the page tells you what is missing instead of guessing.
+          </div>
+        </div>
+
+        <div class="actions">
+          <button id="confirm-open" class="primary" disabled>Share .ics</button>
+          <button id="export-ics" class="ghost" disabled>Download .ics</button>
+        </div>
+      </section>
+    </main>
+
+    <template id="event-card-template">
+      <article class="event-card">
+        <div class="card-topline">
+          <span class="confidence"></span>
+          <span class="source-badge">Parsed line</span>
+        </div>
+
+        <label class="field">
+          <span>Title</span>
+          <input data-field="title" type="text" />
+        </label>
+
+        <div class="grid">
+          <label class="field">
+            <span>Start</span>
+            <input data-field="startAt" type="datetime-local" />
+          </label>
+
+          <label class="field">
+            <span>End</span>
+            <input data-field="endAt" type="datetime-local" />
+          </label>
+        </div>
+
+        <div class="grid">
+          <label class="field checkbox-field">
+            <span>All Day</span>
+            <input data-field="allDay" type="checkbox" />
+          </label>
+        </div>
+
+        <label class="field">
+          <span>Location</span>
+          <input data-field="location" type="text" />
+        </label>
+
+        <label class="field">
+          <span>Notes</span>
+          <textarea data-field="notes" rows="3"></textarea>
+        </label>
+
+        <details class="source-details">
+          <summary>Original Line</summary>
+          <pre class="source-text"></pre>
+        </details>
+      </article>
+    </template>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

@@ -1,0 +1,47 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="78" y1="60" x2="438" y2="452" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF9C9"/>
+      <stop offset="1" stop-color="#FFE270"/>
+    </linearGradient>
+    <linearGradient id="lemon" x1="138" y1="132" x2="376" y2="384" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF799"/>
+      <stop offset="1" stop-color="#FFD84F"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1="306" y1="72" x2="387" y2="140" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A8E26D"/>
+      <stop offset="1" stop-color="#4FAE52"/>
+    </linearGradient>
+    <filter id="shadow" x="78" y="60" width="356" height="376" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#C8A93A" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+
+  <rect x="38" y="38" width="436" height="436" rx="118" fill="url(#bg)"/>
+  <circle cx="106" cy="118" r="14" fill="#FFFDF0" opacity="0.9"/>
+  <circle cx="404" cy="394" r="10" fill="#FFF4B4" opacity="0.9"/>
+
+  <g filter="url(#shadow)">
+    <path d="M256 110C321.722 110 375 163.278 375 229V276C375 341.722 321.722 395 256 395C190.278 395 137 341.722 137 276V229C137 163.278 190.278 110 256 110Z" fill="url(#lemon)"/>
+    <path d="M256 110C321.722 110 375 163.278 375 229V246C375 180.278 321.722 127 256 127C190.278 127 137 180.278 137 246V229C137 163.278 190.278 110 256 110Z" fill="#FFF7AE" opacity="0.75"/>
+    <path d="M255 92C278 66 322 56 356 76C337 104 297 118 255 112V92Z" fill="url(#leaf)"/>
+    <path d="M259 97C275 80 303 69 328 76" stroke="#2D7A39" stroke-width="10" stroke-linecap="round" opacity="0.35"/>
+  </g>
+
+  <ellipse cx="196" cy="301" rx="18" ry="12" fill="#FFB86A" opacity="0.6"/>
+  <ellipse cx="316" cy="301" rx="18" ry="12" fill="#FFB86A" opacity="0.6"/>
+
+  <text
+    x="256"
+    y="283"
+    text-anchor="middle"
+    font-family="'Hiragino Sans GB', 'Hiragino Sans', 'Yu Gothic', 'PingFang SC', sans-serif"
+    font-size="164"
+    font-weight="700"
+    fill="#2E8B57"
+    letter-spacing="-10"
+  >記</text>
+
+  <path d="M161 166C177 150 199 140 224 138" stroke="#FFFDF0" stroke-width="12" stroke-linecap="round" opacity="0.85"/>
+  <path d="M137 194C147 184 160 178 174 176" stroke="#FFFDF0" stroke-width="8" stroke-linecap="round" opacity="0.75"/>
+</svg>

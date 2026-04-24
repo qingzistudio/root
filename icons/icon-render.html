@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calendar Gen Icon</title>
+    <style>
+      html,
+      body {
+        margin: 0;
+        width: 512px;
+        height: 512px;
+        overflow: hidden;
+        background: transparent;
+      }
+
+      body {
+        display: block;
+      }
+
+      svg {
+        width: 512px;
+        height: 512px;
+        display: block;
+      }
+    </style>
+  </head>
+  <body>
+    <svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="calendarTop" x1="135" y1="66" x2="395" y2="112" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#AEE74A" />
+          <stop offset="1" stop-color="#6CC11F" />
+        </linearGradient>
+        <linearGradient id="calendarPaper" x1="124" y1="154" x2="390" y2="404" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#FFFEEE" />
+          <stop offset="1" stop-color="#FFFBD8" />
+        </linearGradient>
+        <linearGradient id="gold" x1="188" y1="42" x2="188" y2="120" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#FFE86A" />
+          <stop offset="1" stop-color="#D8A20A" />
+        </linearGradient>
+        <radialGradient id="alarmFace" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(108 330) rotate(90) scale(88)">
+          <stop stop-color="#FFFC9A" />
+          <stop offset="1" stop-color="#F0EC70" />
+        </radialGradient>
+        <linearGradient id="clockEdge" x1="56" y1="252" x2="154" y2="386" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#C7F141" />
+          <stop offset="1" stop-color="#8DC814" />
+        </linearGradient>
+        <filter id="shadow" x="0" y="0" width="512" height="512" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+          <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#4E6C2E" flood-opacity="0.22" />
+        </filter>
+      </defs>
+
+      <g filter="url(#shadow)">
+        <rect x="118" y="90" width="280" height="322" rx="26" fill="#F6F3C8" stroke="#236B27" stroke-width="8" />
+        <path d="M112 76H400V184H112V76Z" fill="url(#calendarTop)" stroke="#236B27" stroke-width="8" />
+        <rect x="124" y="152" width="266" height="250" rx="22" fill="url(#calendarPaper)" />
+        <rect x="352" y="156" width="26" height="238" rx="10" fill="#EBE7BC" opacity="0.85" />
+        <circle cx="172" cy="118" r="20" fill="#225D1E" />
+        <circle cx="342" cy="118" r="20" fill="#225D1E" />
+        <path d="M154 118C154 95 172 76 195 76" stroke="url(#gold)" stroke-width="15" stroke-linecap="round" />
+        <path d="M324 118C324 95 342 76 365 76" stroke="url(#gold)" stroke-width="15" stroke-linecap="round" />
+        <circle cx="164" cy="92" r="7" fill="#FFF8CE" />
+        <circle cx="334" cy="92" r="7" fill="#FFF8CE" />
+
+        <text
+          x="257"
+          y="236"
+          text-anchor="middle"
+          font-family="'Marker Felt', 'Comic Sans MS', 'Segoe UI', sans-serif"
+          font-size="62"
+          font-weight="700"
+          fill="#FFBE00"
+        >Today</text>
+        <path d="M172 252H342" stroke="#7CCB6B" stroke-width="8" stroke-linecap="round" />
+
+        <text
+          x="256"
+          y="362"
+          text-anchor="middle"
+          font-family="'Avenir Next', 'Segoe UI', sans-serif"
+          font-size="182"
+          font-weight="900"
+          fill="#31A64B"
+          letter-spacing="-6"
+        >3</text>
+        <path d="M195 372H265" stroke="#FFCC00" stroke-width="11" stroke-linecap="round" />
+        <path d="M284 374C284 360 302 359 308 372C314 359 332 360 332 374C332 384 319 394 308 404C297 394 284 384 284 374Z" fill="#54BE4B" />
+
+        <circle cx="108" cy="328" r="80" fill="url(#clockEdge)" stroke="#4A9228" stroke-width="8" />
+        <circle cx="108" cy="328" r="62" fill="url(#alarmFace)" />
+        <ellipse cx="64" cy="256" rx="28" ry="18" fill="#B4E026" stroke="#4A9228" stroke-width="6" transform="rotate(-26 64 256)" />
+        <ellipse cx="154" cy="250" rx="27" ry="17" fill="#B4E026" stroke="#4A9228" stroke-width="6" transform="rotate(24 154 250)" />
+        <line x1="108" y1="328" x2="108" y2="286" stroke="#2B8438" stroke-width="11" stroke-linecap="round" />
+        <line x1="108" y1="328" x2="136" y2="352" stroke="#2B8438" stroke-width="11" stroke-linecap="round" />
+        <circle cx="108" cy="328" r="10" fill="#2B8438" />
+
+        <circle cx="347" cy="360" r="54" fill="#FFD838" stroke="#F0AF00" stroke-width="8" />
+        <circle cx="347" cy="360" r="40" fill="#FFF5C4" />
+        <line x1="347" y1="360" x2="347" y2="333" stroke="#2B8438" stroke-width="8" stroke-linecap="round" />
+        <line x1="347" y1="360" x2="365" y2="376" stroke="#2B8438" stroke-width="8" stroke-linecap="round" />
+        <circle cx="347" cy="360" r="7" fill="#2B8438" />
+
+        <path d="M377 138C377 102 407 74 441 74C470 74 493 95 493 121C493 143 477 160 457 166L460 188L418 172C395 172 377 157 377 138Z" fill="#FFFEEE" stroke="#8CC51A" stroke-width="8" />
+        <circle cx="433" cy="130" r="30" fill="#FFE132" />
+        <path d="M410 183C410 169 428 168 434 180C440 168 457 170 457 183C457 193 446 201 434 210C422 201 410 193 410 183Z" fill="#FFD416" />
+        <rect x="428" y="123" width="10" height="36" rx="5" fill="#3EA33A" />
+        <circle cx="433" cy="174" r="10" fill="#3EA33A" />
+
+        <path d="M382 132C382 103 405 78 433 78C460 78 482 100 482 127V144L495 158L470 162C461 173 448 180 433 180C405 180 382 158 382 132Z" fill="#FFE436" stroke="#C98D00" stroke-width="8" />
+        <ellipse cx="424" cy="112" rx="10" ry="7" fill="#FFF8D0" transform="rotate(-18 424 112)" />
+        <ellipse cx="455" cy="118" rx="7" ry="5" fill="#FFF8D0" transform="rotate(22 455 118)" />
+      </g>
+
+      <g fill="#FFD916">
+        <path d="M76 130C88 124 92 120 96 104C100 120 104 124 116 130C104 136 100 140 96 156C92 140 88 136 76 130Z" />
+        <path d="M118 80C126 76 129 74 132 62C135 74 138 76 146 80C138 84 135 87 132 98C129 87 126 84 118 80Z" />
+        <ellipse cx="446" cy="68" rx="9" ry="20" transform="rotate(18 446 68)" />
+        <ellipse cx="472" cy="74" rx="9" ry="22" transform="rotate(26 472 74)" />
+        <ellipse cx="492" cy="92" rx="8" ry="17" transform="rotate(36 492 92)" />
+        <ellipse cx="54" cy="260" rx="8" ry="18" transform="rotate(-22 54 260)" />
+        <ellipse cx="74" cy="248" rx="8" ry="18" transform="rotate(-30 74 248)" />
+      </g>
+    </svg>
+  </body>
+</html>

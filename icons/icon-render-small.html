@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calendar Gen Small Icon</title>
+    <style>
+      html,
+      body {
+        margin: 0;
+        width: 512px;
+        height: 512px;
+        overflow: hidden;
+        background: transparent;
+      }
+
+      body {
+        display: block;
+      }
+
+      svg {
+        width: 512px;
+        height: 512px;
+        display: block;
+      }
+    </style>
+  </head>
+  <body>
+    <svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="calendarTopSmall" x1="112" y1="78" x2="398" y2="126" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#B1E94E" />
+          <stop offset="1" stop-color="#70C41F" />
+        </linearGradient>
+        <linearGradient id="paperSmall" x1="114" y1="154" x2="400" y2="428" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#FFFEEF" />
+          <stop offset="1" stop-color="#FFFAD3" />
+        </linearGradient>
+        <linearGradient id="clockEdgeSmall" x1="56" y1="274" x2="164" y2="388" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#C5ED3C" />
+          <stop offset="1" stop-color="#88C411" />
+        </linearGradient>
+        <filter id="shadowSmall" x="0" y="0" width="512" height="512" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+          <feDropShadow dx="0" dy="7" stdDeviation="9" flood-color="#4D692D" flood-opacity="0.2" />
+        </filter>
+      </defs>
+
+      <g filter="url(#shadowSmall)">
+        <rect x="104" y="84" width="304" height="344" rx="34" fill="#F4F1C4" stroke="#236B27" stroke-width="10" />
+        <path d="M98 66H414V186H98V66Z" fill="url(#calendarTopSmall)" stroke="#236B27" stroke-width="10" />
+        <rect x="114" y="148" width="284" height="270" rx="24" fill="url(#paperSmall)" />
+        <circle cx="166" cy="114" r="24" fill="#225D1E" />
+        <circle cx="346" cy="114" r="24" fill="#225D1E" />
+        <path d="M146 114C146 85 170 62 199 62" stroke="#E2B218" stroke-width="18" stroke-linecap="round" />
+        <path d="M326 114C326 85 350 62 379 62" stroke="#E2B218" stroke-width="18" stroke-linecap="round" />
+
+        <text
+          x="256"
+          y="244"
+          text-anchor="middle"
+          font-family="'Marker Felt', 'Comic Sans MS', 'Segoe UI', sans-serif"
+          font-size="60"
+          font-weight="700"
+          fill="#FFBE00"
+        >Today</text>
+        <path d="M172 258H340" stroke="#7CCB6B" stroke-width="10" stroke-linecap="round" />
+
+        <text
+          x="256"
+          y="382"
+          text-anchor="middle"
+          font-family="'Avenir Next', 'Segoe UI', sans-serif"
+          font-size="194"
+          font-weight="900"
+          fill="#2EA547"
+          letter-spacing="-7"
+        >3</text>
+
+        <circle cx="98" cy="332" r="84" fill="url(#clockEdgeSmall)" stroke="#4A9228" stroke-width="10" />
+        <circle cx="98" cy="332" r="64" fill="#FBF88C" />
+        <line x1="98" y1="332" x2="98" y2="289" stroke="#2B8438" stroke-width="12" stroke-linecap="round" />
+        <line x1="98" y1="332" x2="128" y2="358" stroke="#2B8438" stroke-width="12" stroke-linecap="round" />
+        <circle cx="98" cy="332" r="11" fill="#2B8438" />
+
+        <path d="M360 154C360 122 385 97 416 97C444 97 466 118 466 145V162L482 178L452 182C442 194 429 201 414 201C384 201 360 178 360 154Z" fill="#FFE436" stroke="#C98D00" stroke-width="10" />
+      </g>
+
+      <g fill="#FFD916">
+        <path d="M78 120C90 114 94 110 98 94C102 110 106 114 118 120C106 126 102 130 98 146C94 130 90 126 78 120Z" />
+        <ellipse cx="454" cy="78" rx="10" ry="21" transform="rotate(20 454 78)" />
+        <ellipse cx="478" cy="90" rx="9" ry="18" transform="rotate(34 478 90)" />
+      </g>
+    </svg>
+  </body>
+</html>
